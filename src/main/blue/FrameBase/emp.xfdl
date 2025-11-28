@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<FDL version="2.1">
+  <Form id="emp" width="800" height="600" titletext="New Form">
+    <Layouts>
+      <Layout height="600" mobileorientation="landscape" width="800">
+        <Grid id="Grid00" taborder="0" left="38" top="69" width="412" height="201" binddataset="emp">
+          <Formats>
+            <Format id="default">
+              <Columns>
+                <Column size="80"/>
+                <Column size="80"/>
+                <Column size="80"/>
+                <Column size="80"/>
+              </Columns>
+              <Rows>
+                <Row size="24" band="head"/>
+                <Row size="24"/>
+              </Rows>
+              <Band id="head">
+                <Cell text="사원코드"/>
+                <Cell col="1" text="사원이름"/>
+                <Cell col="2" text="집코드"/>
+                <Cell col="3" text="주소"/>
+              </Band>
+              <Band id="body">
+                <Cell text="bind:empCd"/>
+                <Cell col="1" text="bind:empNm"/>
+                <Cell col="2" text="bind:empZipCd"/>
+                <Cell col="3" text="bind:empZipNm"/>
+              </Band>
+            </Format>
+          </Formats>
+        </Grid>
+        <Button id="Button00" taborder="1" text="조회" left="150" top="20" width="100" height="30" onclick="Button00_onclick"/>
+      </Layout>
+    </Layouts>
+    <Objects>
+      <Dataset id="emp">
+        <ColumnInfo>
+          <ConstColumn id="empCd" type="STRING" size="4"/>
+          <ConstColumn id="empNm" type="STRING" size="20"/>
+          <ConstColumn id="empZipCd" type="STRING" size="5"/>
+          <ConstColumn id="empZipNm" type="STRING" size="50"/>
+        </ColumnInfo>
+      </Dataset>
+    </Objects>
+    <Script type="xscript5.1"><![CDATA[
+this.Button00_onclick = function(obj:nexacro.Button,e:nexacro.ClickEventInfo)
+{
+	 var id = "search";  
+     var url = "http://localhost:8090/search";
+     var reqDs = "";
+     var respDs = "emp=dsEmp";
+     var args = "";
+     var callback = "callback";
+	 this.transaction(id,url,reqDs,respDs,args,callback)
+};
+
+this.callback = function(id, code, message)
+{
+
+	if(id=="search"){
+		 if (code == 0) {
+			  this.alert(message);
+			  trace(message);
+		 } else {
+			  this.alert("Error["+code+"]:"+message);
+			  trace("Error["+code+"]:"+message);
+		 }	
+     }		 
+ }
+
+]]></Script>
+  </Form>
+</FDL>

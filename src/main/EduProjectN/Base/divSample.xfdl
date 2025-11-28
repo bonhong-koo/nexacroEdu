@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<FDL version="2.1">
+  <Form id="divSample" width="1280" height="720" titletext="New Form">
+    <Layouts>
+      <Layout height="720" width="1280">
+        <Div id="Div00" taborder="0" text="Div00" left="33" top="24" width="452" height="282">
+          <Layouts>
+            <Layout>
+              <Button id="Button00" taborder="0" text="Button00" left="10" top="11" width="171" height="73"/>
+              <Combo id="Combo00" taborder="1" text="Combo00" left="209" top="39" width="199" height="50"/>
+              <Button id="Button01" taborder="2" text="Button01" left="40" top="117" width="183" height="28"/>
+              <Button id="Button02" taborder="3" text="Button02" left="40" top="167" width="264" height="95"/>
+            </Layout>
+          </Layouts>
+        </Div>
+        <Tab id="Tab00" taborder="1" tabindex="0" left="50" top="369" width="359" height="181" onchanged="Tab00_onchanged">
+          <Tabpages>
+            <Tabpage id="Tabpage1" text="Tabpage1"/>
+            <Tabpage id="Tabpage2" text="Tabpage2"/>
+          </Tabpages>
+        </Tab>
+      </Layout>
+    </Layouts>
+    <Script type="xscript5.1"><![CDATA[
+this.Tab00_onchanged = function(obj:nexacro.Tab,e:nexacro.TabIndexChangeEventInfo)
+{
+	
+};
+]]></Script>
+  </Form>
+</FDL>

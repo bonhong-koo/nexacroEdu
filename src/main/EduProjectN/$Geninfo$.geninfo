@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <GenInfo version="1.1">
+    <Rule>
+      <ENV rule_version="1.05"/>
+      <ADL rule_version="1.14"/>
+      <FDL rule_version="1.04"/>
+      <XCSS rule_version="1.04"/>
+      <Script rule_version="1.02"/>
+    </Rule>
+    <Info project="C:\blueNexaEx\workspace\blueNexaEx\src\main\EduProjectN\" generated="C:\Users\B\Documents\TOBESOFT\Nexacro N\outputs\EduProjectN\">
+      <File url="typedefinition.xml" checksum="20211222145916" errormsg=""/>
+      <File url="appvariables.xml" checksum="20211215100344" errormsg=""/>
+      <File url="environment.xml" checksum="20211103111938" errormsg=""/>
+      <File url="_resource_\_theme_\edu_theme_d\theme.xcss" checksum="20211213140148" errormsg=""/>
+      <File url="_resource_\_theme_\edu_theme_m\theme.xcss" checksum="20210426134526" errormsg=""/>
+      <File url="Application_Desktop.xadl" checksum="20211222153002" errormsg=""/>
+      <File url="_resource_\_xcss_\EduProjectN.xcss" checksum="20211112112934" errormsg=""/>
+      <File url="_resource_\_xcss_\tutorial_asset.xcss" checksum="20211119141022" errormsg=""/>
+      <File url="FrameBase\TopFrame.xfdl" checksum="20210903142818" errormsg=""/>
+      <File url="FrameBase\LeftFrame.xfdl" checksum="20211213142042" errormsg=""/>
+      <File url="FrameBase\MdiFrame.xfdl" checksum="20211222142808" errormsg=""/>
+      <File url="FrameBase\MainForm.xfdl" checksum="20211213141412" errormsg=""/>
+      <File url="Application_Phone.xadl" checksum="20211112104356" errormsg=""/>
+      <File url="C:\Program Files (x86)\TOBESOFT\Nexacro N\SDK\21.0.0\nexacrolib\framework\Framework.json" checksum="20211201114542" errormsg=""/>
+      <File url="C:\Program Files (x86)\TOBESOFT\Nexacro N\SDK\21.0.0\nexacrolib\resources\Resource.json" checksum="20211201114544" errormsg=""/>
+      <File url="C:\Program Files (x86)\TOBESOFT\Nexacro N\SDK\21.0.0\nexacrolib\component\CompBase.json" checksum="20211201114538" errormsg=""/>
+      <File url="C:\Program Files (x86)\TOBESOFT\Nexacro N\SDK\21.0.0\nexacrolib\component\ComComp.json" checksum="20211201114538" errormsg=""/>
+      <File url="C:\Program Files (x86)\TOBESOFT\Nexacro N\SDK\21.0.0\nexacrolib\component\Grid.json" checksum="20211201114540" errormsg=""/>
+      <File url="C:\Program Files (x86)\TOBESOFT\Nexacro N\SDK\21.0.0\nexacrolib\component\DeviceAPI.json" checksum="20211201114538" errormsg=""/>
+      <File url="C:\Program Files (x86)\TOBESOFT\Nexacro N\SDK\21.0.0\nexacrolib\component\ListView.json" checksum="20211201114544" errormsg=""/>
+      <File url="Base\Hello.xfdl" checksum="20210902135324" errormsg=""/>
+      <File url="Base\Hello_Sample.xfdl" checksum="20251111155150" errormsg=""/>
+      <File url="FrameBase\WorkFrame.xfdl" checksum="20191205093408" errormsg=""/>
+      <File url="Form\Form_Emp.xfdl" checksum="20211213140418" errormsg=""/>
+      <File url="Form\Form_Emp_Exe.xfdl" checksum="20251114144737" errormsg=""/>
+      <File url="Form\Form_Emp_Sample.xfdl" checksum="20251114103328" errormsg=""/>
+      <File url="Form\Form_MultiLayout.xfdl" checksum="20211213140902" errormsg=""/>
+      <File url="Form\Form_Organization.xfdl" checksum="20211222142134" errormsg=""/>
+      <File url="Form\Form_Popup.xfdl" checksum="20211213140902" errormsg=""/>
+      <File url="Form\Form_Popup_Sub.xfdl" checksum="20210902162636" errormsg=""/>
+      <File url="Form\Form_Popup_Sub2.xfdl" checksum="20211102084844" errormsg=""/>
+      <File url="Popup\Pop_DeptSearch.xfdl" checksum="20210813150426" errormsg=""/>
+      <File url="Popup\Pop_DeptSearch_Exe.xfdl" checksum="20210813150548" errormsg=""/>
+      <File url="Popup\Pop_EmpSearch.xfdl" checksum="20210818165242" errormsg=""/>
+      <File url="Comp\Comp_Base.xfdl" checksum="20211101093800" errormsg=""/>
+      <File url="Comp\Comp_Base_Sub.xfdl" checksum="20210818101200" errormsg=""/>
+      <File url="Comp\Comp_Button.xfdl" checksum="20210903165418" errormsg=""/>
+      <File url="Comp\Comp_Calendar.xfdl" checksum="20210902171216" errormsg=""/>
+      <File url="Comp\Comp_CheckBox.xfdl" checksum="20210902171234" errormsg=""/>
+      <File url="Comp\Comp_Combo.xfdl" checksum="20211027161540" errormsg=""/>
+      <File url="Comp\Comp_Dataset.xfdl" checksum="20210902171304" errormsg=""/>
+      <File url="Comp\Comp_Div.xfdl" checksum="20211213140852" errormsg=""/>
+      <File url="Comp\Comp_Div_Sub.xfdl" checksum="20210902153840" errormsg=""/>
+      <File url="Comp\Comp_Edit.xfdl" checksum="20210902171338" errormsg=""/>
+      <File url="Comp\Comp_Grid.xfdl" checksum="20211112112736" errormsg=""/>
+      <File url="Comp\Comp_Grid_Cell.xfdl" checksum="20210902171410" errormsg=""/>
+      <File url="Comp\Comp_ImageViewer.xfdl" checksum="20210902171434" errormsg=""/>
+      <File url="Comp\Comp_ListBox.xfdl" checksum="20211027161846" errormsg=""/>
+      <File url="Comp\Comp_ListView.xfdl" checksum="20210903172514" errormsg=""/>
+      <File url="Comp\Comp_MaskEdit.xfdl" checksum="20210902171458" errormsg=""/>
+      <File url="Comp\Comp_ProgressBar.xfdl" checksum="20210902171504" errormsg=""/>
+      <File url="Comp\Comp_Radio.xfdl" checksum="20210902171518" errormsg=""/>
+      <File url="Comp\Comp_Spin.xfdl" checksum="20210902171528" errormsg=""/>
+      <File url="Comp\Comp_Static.xfdl" checksum="20210902171536" errormsg=""/>
+      <File url="Comp\Comp_Tab.xfdl" checksum="20210902171550" errormsg=""/>
+      <File url="Comp\Comp_Tab_Sub.xfdl" checksum="20210902153840" errormsg=""/>
+      <File url="Comp\Comp_TextArea.xfdl" checksum="20210902171602" errormsg=""/>
+      <File url="CompExt\compExt_DataObject2.xfdl" checksum="20210902153950" errormsg=""/>
+      <File url="CompExt\CompExt_DataObject_twoway.xfdl" checksum="20211102085410" errormsg=""/>
+      <File url="CompExt\CompExt_FileUpDown.xfdl" checksum="20210915174444" errormsg=""/>
+      <File url="CompExt\CompExt_FileUpDownTransfer.xfdl" checksum="20211102091058" errormsg=""/>
+      <File url="CompExt\CompExt_Sketch.xfdl" checksum="20210902175030" errormsg=""/>
+      <File url="CompExt\CompExt_WebBrowser.xfdl" checksum="20210902175046" errormsg=""/>
+      <File url="CompCom\CompCom_Arrange.xfdl" checksum="20211213140852" errormsg=""/>
+      <File url="CompCom\CompCom_Bind.xfdl" checksum="20210902171654" errormsg=""/>
+      <File url="CompCom\CompCom_Event.xfdl" checksum="20211027161902" errormsg=""/>
+      <File url="CompCom\CompCom_Transaction.xfdl" checksum="20211213140854" errormsg=""/>
+      <File url="CompCom\CompCom_Transaction_Sub1.xfdl" checksum="20211102082324" errormsg=""/>
+      <File url="CompCom\CompCom_Transaction_Sub2.xfdl" checksum="20211102082050" errormsg=""/>
+      <File url="EnvApp\EnvApp_Base.xfdl" checksum="20210903095818" errormsg=""/>
+      <File url="Smpl\ArrangeFit.xfdl" checksum="20211213141018" errormsg=""/>
+      <File url="Smpl\ArrangeSplit.xfdl" checksum="20210818162118" errormsg=""/>
+      <File url="Smpl\GridSum.xfdl" checksum="20210902175150" errormsg=""/>
+      <File url="Smpl\GridTree.xfdl" checksum="20210902154558" errormsg=""/>
+      <File url="Exe\Exe_Chap1_Dataset.xfdl" checksum="20251114130327" errormsg=""/>
+      <File url="Exe\Exe_Chap2_Grid.xfdl" checksum="20211006155754" errormsg=""/>
+      <File url="Exe\Exe_Chap3_Div_PopupDiv.xfdl" checksum="20211213140854" errormsg=""/>
+      <File url="Exe\Exe_Chap3_Div_PopupDiv_Sub.xfdl" checksum="20211006155852" errormsg=""/>
+      <File url="Exe\Exe_Chap4_Form.xfdl" checksum="20211213140856" errormsg=""/>
+      <File url="Exe\Exe_Chap4_Form_Popup.xfdl" checksum="20211006160010" errormsg=""/>
+      <File url="Exe\Exe_Chap5_Comp.xfdl" checksum="20211213140858" errormsg=""/>
+      <File url="Exe\Exe_Sample.xfdl" checksum="20211213140900" errormsg=""/>
+      <File url="Exe\Exe_Sample_Detail.xfdl" checksum="20211006154626" errormsg=""/>
+      <File url="Exe\Exe_Sample_Popup.xfdl" checksum="20211006154544" errormsg=""/>
+      <File url="Base\divSample.xfdl" checksum="20251111161532" errormsg=""/>
+      <File url="Base\Resize.xfdl" checksum="20251114091938" errormsg=""/>
+    </Info>
+  </GenInfo>
+</root>

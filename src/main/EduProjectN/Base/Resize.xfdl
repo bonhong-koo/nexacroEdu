@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<FDL version="2.1">
+  <Form id="Resize" width="1280" height="720" titletext="New Form">
+    <Layouts>
+      <Layout height="720" mobileorientation="landscape" width="1280">
+        <Button id="Button00" taborder="0" text="Button00" left="224" top="83" width="6.25%" height="30"/>
+        <Button id="Button01" taborder="1" text="Button01" left="Button00:50" top="83" width="80" height="30"/>
+      </Layout>
+    </Layouts>
+  </Form>
+</FDL>

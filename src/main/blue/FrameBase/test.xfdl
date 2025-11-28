@@ -1,0 +1,237 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<FDL version="2.1">
+  <Form id="test" width="1280" height="720" titletext="New Form">
+    <Layouts>
+      <Layout height="720" mobileorientation="landscape" width="1280">
+        <Tab id="Tab00" taborder="0" tabindex="0" left="130" top="92" width="924" height="475" onchanged="Tab00_onchanged">
+          <Tabpages>
+            <Tabpage id="Tabpage1" text="사원정보" border="2px solid black">
+              <Layouts>
+                <Layout>
+                  <Grid id="Grid00" taborder="0" left="21" top="78" width="437" height="346" border="1px solid black" binddataset="ds_emp">
+                    <Formats>
+                      <Format id="default">
+                        <Columns>
+                          <Column size="109"/>
+                          <Column size="109"/>
+                          <Column size="109"/>
+                          <Column size="109"/>
+                        </Columns>
+                        <Rows>
+                          <Row size="24" band="head"/>
+                          <Row size="24"/>
+                        </Rows>
+                        <Band id="head">
+                          <Cell text="사원코드"/>
+                          <Cell col="1" text="사원명"/>
+                          <Cell col="2" text="ZIP코드"/>
+                          <Cell col="3" text="주소"/>
+                        </Band>
+                        <Band id="body">
+                          <Cell text="bind:empcd"/>
+                          <Cell col="1" text="bind:empnm"/>
+                          <Cell col="2" text="bind:empzipcd"/>
+                          <Cell col="3" text="bind:value"/>
+                        </Band>
+                      </Format>
+                    </Formats>
+                  </Grid>
+                  <Button id="btn_search" taborder="1" text="조회" left="338" top="13" width="120" height="50" onclick="Tab00_Tabpage1_btn_search_onclick"/>
+                  <Div id="Div00" taborder="2" text="사원코드" left="508" top="75" width="147" height="53" border="1px solid black" color="aqua" background="#00ffff"/>
+                  <Div id="div_empcd" taborder="3" left="655" top="75" width="147" height="53" border="1px solid black, 1px solid black, 1px solid black, 0px solid black" color="aqua">
+                    <Layouts>
+                      <Layout>
+                        <Edit id="empcd" taborder="0" left="10" top="7" width="130" height="36"/>
+                      </Layout>
+                    </Layouts>
+                  </Div>
+                  <Div id="Div00_01" taborder="4" text="사원명" left="508" top="128" width="147" height="53" border="0px solid black, 1px solid black, 1px solid black" color="aqua" background="#00ffff"/>
+                  <Div id="Div00_02" taborder="5" text="ZIP코드" left="508" top="181" width="147" height="53" border="0px solid black, 1px solid black, 1px solid black" color="aqua" background="#00ffff"/>
+                  <Div id="Div00_03" taborder="6" text="주소" left="508" top="234" width="147" height="53" border="0px solid black, 1px solid black, 1px solid black" color="aqua" background="#00ffff"/>
+                  <Div id="div_empnm" taborder="7" left="655" top="128" width="147" height="53" border="0px solid black, 1px solid black, 1px solid black, 0px solid black" color="aqua" text="">
+                    <Layouts>
+                      <Layout>
+                        <Edit id="empnm" taborder="0" left="10" top="7" width="130" height="36"/>
+                      </Layout>
+                    </Layouts>
+                  </Div>
+                  <Div id="div_empzipcode" taborder="8" left="655" top="181" width="147" height="53" border="0px solid black, 1px solid black, 1px solid black, 0px solid black" color="aqua">
+                    <Layouts>
+                      <Layout>
+                        <Edit id="empzipcd" taborder="0" left="10" top="7" width="130" height="36"/>
+                      </Layout>
+                    </Layouts>
+                  </Div>
+                  <Div id="div_value" taborder="9" left="655" top="234" width="147" height="53" border="0px solid black, 1px solid black, 1px solid black, 0px solid black" color="aqua">
+                    <Layouts>
+                      <Layout>
+                        <Edit id="value" taborder="0" left="10" top="7" width="130" height="36"/>
+                      </Layout>
+                    </Layouts>
+                  </Div>
+                  <Button id="btn_delete" taborder="10" text="삭제" left="485" top="13" width="120" height="50" onclick="Tab00_Tabpage1_btn_delete_onclick"/>
+                  <Button id="btn_insert" taborder="11" text="추가" left="628" top="13" width="120" height="50" onclick="Tab00_Tabpage1_btn_insert_onclick"/>
+                  <Button id="btn_save" taborder="12" text="저장" left="778" top="13" width="120" height="50" enable="true" onclick="Tab00_Tabpage1_btn_save_onclick"/>
+                </Layout>
+              </Layouts>
+            </Tabpage>
+            <Tabpage id="Tabpage2" text="사원정보2" border="2px solid black">
+              <Layouts>
+                <Layout>
+                  <Grid id="Grid00" taborder="0" left="31" top="100" width="827" height="308" binddataset="ds_exam2" border="1px solid black">
+                    <Formats>
+                      <Format id="default">
+                        <Columns>
+                          <Column size="135"/>
+                          <Column size="135"/>
+                          <Column size="135"/>
+                          <Column size="135"/>
+                          <Column size="135"/>
+                          <Column size="135"/>
+                        </Columns>
+                        <Rows>
+                          <Row size="24" band="head"/>
+                          <Row size="24"/>
+                        </Rows>
+                        <Band id="head">
+                          <Cell text="사원코드"/>
+                          <Cell col="1" text="사원명"/>
+                          <Cell col="2" text="년차"/>
+                          <Cell col="3" text="기본급"/>
+                          <Cell col="4" text="수당"/>
+                          <Cell col="5" text="연봉"/>
+                        </Band>
+                        <Band id="body">
+                          <Cell text="bind:empcd" displaytype="mask" edittype="mask" maskedittype="string" maskeditformat="A-###"/>
+                          <Cell col="1" text="bind:empnm"/>
+                          <Cell col="2" text="expr:year + '년차'"/>
+                          <Cell col="3" displaytype="normal" text="bind:basics" edittype="none" maskedittype="string"/>
+                          <Cell col="4" text="bind:allowance"/>
+                          <Cell col="5" text="bind:salary"/>
+                        </Band>
+                      </Format>
+                    </Formats>
+                  </Grid>
+                  <Button id="Button00" taborder="1" text="조회" left="738" top="28" width="120" height="50" onclick="Tab00_Tabpage2_Button00_onclick"/>
+                </Layout>
+              </Layouts>
+            </Tabpage>
+            <Tabpage id="Tabpage3" text="가족수당" border="2px solid black">
+              <Layouts>
+                <Layout/>
+              </Layouts>
+            </Tabpage>
+          </Tabpages>
+        </Tab>
+      </Layout>
+    </Layouts>
+    <Script type="xscript5.1"><![CDATA[
+this.Tab00_Tabpage1_btn_search_onclick = function(obj:nexacro.Button,e:nexacro.ClickEventInfo)
+{
+	var id = "search";
+	var url = "http://localhost:8090/search";
+	var reqDs = "";
+	var respDs = "ds_emp=ds_emp";
+	var args = "";
+	var callback = "callback";
+	
+	this.transaction(id,url,reqDs,respDs,args,callback);
+	
+	
+};
+
+this.callback = function(id, code, message){
+	if(id=="search"){
+		 if (code == 0) {
+			  this.alert(message);
+			  trace(message);
+			  trace(this.ds_emp.getRowCount());
+		 } else {
+			  this.alert("Error["+code+"]:"+message);
+			  trace("Error["+code+"]:"+message);
+		 }	
+     }else if(id == "exam2"){
+		if(code == 0){
+			this.alert(message);
+			trace(message);
+			
+		}else{
+			this.alert("Error["+code+"]:"+message);
+			trace("Error["+code+"]:"+message);
+		}
+	 }else if(id=='save'){
+		if(code == 0){
+			this.alert(message);
+			trace(code);
+			trace(message);
+		}else{
+			this.alert("Error["+code+"]:"+message);
+			trace("Error["+code+"]:"+message);
+		}
+	 }
+}
+this.Tab00_Tabpage2_Button00_onclick = function(obj:nexacro.Button,e:nexacro.ClickEventInfo)
+{
+	var id = "exam2";
+	var url = "http://localhost:8090/exam2";
+	var reqDs = "";
+	var respDs = "ds_exam2=ds_exam2";
+	var args = "";
+	var callback = "callback";
+	
+	this.transaction(id,url,reqDs,respDs,args,callback);
+};
+
+this.Tab00_Tabpage1_btn_delete_onclick = function(obj:nexacro.Button,e:nexacro.ClickEventInfo)
+{
+	if(this.confirm('삭제하시겠습니까?')){
+		this.ds_emp.deleteRow(this.ds_emp.rowposition);
+	}
+	
+};
+
+this.Tab00_Tabpage1_btn_insert_onclick = function(obj:nexacro.Button,e:nexacro.ClickEventInfo)
+{
+	this.ds_emp.addRow();
+};
+
+this.Tab00_Tabpage1_btn_save_onclick = function(obj:nexacro.Button,e:nexacro.ClickEventInfo)
+{
+	var id = "save";
+	var url = "http://localhost:8090/save";
+	var reqDs = "ds_emp=ds_emp:U";
+	var respDs = "";
+	var args = "";
+	var callback = "callback";
+	
+	this.transaction(id,url,reqDs,respDs,args,callback);
+};
+]]></Script>
+    <Objects>
+      <Dataset id="ds_emp">
+        <ColumnInfo>
+          <ConstColumn id="empcd" type="STRING" size="4"/>
+          <ConstColumn id="empnm" type="STRING" size="5"/>
+          <ConstColumn id="empzipcd" type="STRING" size="5"/>
+          <ConstColumn id="value" type="STRING" size="256"/>
+        </ColumnInfo>
+      </Dataset>
+      <Dataset id="ds_exam2">
+        <ColumnInfo>
+          <ConstColumn id="empcd" type="STRING" size="4"/>
+          <ConstColumn id="empnm" type="STRING" size="4"/>
+          <ConstColumn id="year" type="STRING" size="2"/>
+          <ConstColumn id="basics" type="INT" size="30"/>
+          <ConstColumn id="allowance" type="INT" size="30"/>
+          <ConstColumn id="salary" type="INT" size="30"/>
+        </ColumnInfo>
+      </Dataset>
+    </Objects>
+    <Bind>
+      <BindItem id="item0" compid="Tab00.Tabpage1.form.div_empcd.form.empcd" propid="value" datasetid="ds_emp" columnid="empcd"/>
+      <BindItem id="item1" compid="Tab00.Tabpage1.form.div_empnm.form.empnm" propid="value" datasetid="ds_emp" columnid="empnm"/>
+      <BindItem id="item2" compid="Tab00.Tabpage1.form.div_empzipcode.form.empzipcd" propid="value" datasetid="ds_emp" columnid="empzipcd"/>
+      <BindItem id="item3" compid="Tab00.Tabpage1.form.div_value.form.value" propid="value" datasetid="ds_emp" columnid="value"/>
+    </Bind>
+  </Form>
+</FDL>

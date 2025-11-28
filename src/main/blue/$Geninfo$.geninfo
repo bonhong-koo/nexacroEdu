@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <GenInfo version="1.1">
+    <Rule>
+      <ENV rule_version="1.05"/>
+      <ADL rule_version="1.14"/>
+      <FDL rule_version="1.04"/>
+      <XCSS rule_version="1.04"/>
+      <Script rule_version="1.02"/>
+    </Rule>
+    <Info project="C:\blueNexaEx\workspace\blueNexaEx\src\main\blue\" generated="C:\Users\B\Documents\TOBESOFT\Nexacro N\outputs\blue\">
+      <File url="typedefinition.xml" checksum="20220216132643" errormsg=""/>
+      <File url="appvariables.xml" checksum="20220216132643" errormsg=""/>
+      <File url="environment.xml" checksum="20220216132642" errormsg=""/>
+      <File url="_resource_\_theme_\default\theme.xcss" checksum="20220216132643" errormsg=""/>
+      <File url="Application_Desktop.xadl" checksum="20220216132643" errormsg=""/>
+      <File url="FrameBase\Form_Work.xfdl" checksum="20220216132643" errormsg=""/>
+      <File url="C:\Program Files (x86)\TOBESOFT\Nexacro N\SDK\21.0.0\nexacrolib\framework\Framework.json" checksum="20211201114542" errormsg=""/>
+      <File url="C:\Program Files (x86)\TOBESOFT\Nexacro N\SDK\21.0.0\nexacrolib\resources\Resource.json" checksum="20211201114544" errormsg=""/>
+      <File url="C:\Program Files (x86)\TOBESOFT\Nexacro N\SDK\21.0.0\nexacrolib\component\CompBase.json" checksum="20211201114538" errormsg=""/>
+      <File url="C:\Program Files (x86)\TOBESOFT\Nexacro N\SDK\21.0.0\nexacrolib\component\ComComp.json" checksum="20211201114538" errormsg=""/>
+      <File url="C:\Program Files (x86)\TOBESOFT\Nexacro N\SDK\21.0.0\nexacrolib\component\Grid.json" checksum="20211201114540" errormsg=""/>
+      <File url="C:\Program Files (x86)\TOBESOFT\Nexacro N\SDK\21.0.0\nexacrolib\component\ListView.json" checksum="20211201114544" errormsg=""/>
+      <File url="C:\Program Files (x86)\TOBESOFT\Nexacro N\SDK\21.0.0\nexacrolib\component\DeviceAPI.json" checksum="20211201114538" errormsg=""/>
+      <File url="FrameBase\emp.xfdl" checksum="20220218105618" errormsg=""/>
+      <File url="FrameBase\emp6.xfdl" checksum="20220216154022" errormsg=""/>
+      <File url="FrameBase\test.xfdl" checksum="20251117172048" errormsg=""/>
+    </Info>
+  </GenInfo>
+</root>

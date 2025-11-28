@@ -1,0 +1,277 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<FDL version="2.1">
+  <Form id="emp6" width="1280" height="720" titletext="New Form">
+    <Layouts>
+      <Layout height="720" width="1280">
+        <MaskEdit id="MaskEdit00" taborder="0" left="177" top="26" width="133" height="41" format="A###" type="string" onchanged="MaskEdit00_onchanged"/>
+        <Edit id="Edit00" taborder="1" left="177" top="83" width="133" height="40" onchanged="Edit00_onchanged"/>
+        <Div id="Div00" taborder="2" text="사원코드" left="82" top="21" width="88" height="46"/>
+        <Div id="Div00_00" taborder="3" text="사원명" left="86" top="77" width="88" height="46">
+          <Layouts>
+            <Layout/>
+          </Layouts>
+        </Div>
+        <Div id="Div01" taborder="4" text="가족관계" left="83" top="140" width="70" height="38"/>
+        <Edit id="Edit01" taborder="5" left="168" top="195" width="144" height="40"/>
+        <Div id="Div02" taborder="6" text="가족명" left="92" top="200" width="61" height="35"/>
+        <Grid id="Grid00" taborder="7" left="40" top="255" width="514" height="170" binddataset="family" oncellclick="Grid00_oncellclick">
+          <Formats>
+            <Format id="default">
+              <Columns>
+                <Column size="80"/>
+                <Column size="80"/>
+                <Column size="80"/>
+                <Column size="80"/>
+                <Column size="80"/>
+                <Column size="80"/>
+                <Column size="80"/>
+              </Columns>
+              <Rows>
+                <Row size="24" band="head"/>
+                <Row size="24"/>
+              </Rows>
+              <Band id="head">
+                <Cell text="empCd"/>
+                <Cell col="1" text="empNm"/>
+                <Cell col="2" text="code"/>
+                <Cell col="3" text="value"/>
+                <Cell col="4" text="familyName"/>
+                <Cell col="5" text="childeatra"/>
+                <Cell col="6" text="oldeatra"/>
+              </Band>
+              <Band id="body">
+                <Cell text="bind:empCd"/>
+                <Cell col="1" text="bind:empNm"/>
+                <Cell col="2" text="bind:code"/>
+                <Cell col="3" text="bind:code" edittype="combo" combodataset="familyon" combodatacol="value" combocodecol="code" displaytype="combocontrol"/>
+                <Cell col="4" text="bind:familyName"/>
+                <Cell col="5" text="bind:childeatra"/>
+                <Cell col="6" text="bind:oldeatra"/>
+              </Band>
+            </Format>
+          </Formats>
+        </Grid>
+        <Button id="Button00" taborder="8" text="조회" left="447" top="193" width="83" height="44" onclick="Button00_onclick"/>
+        <Combo id="Combo00" taborder="9" text="Combo00" left="173" top="142" width="140" height="38" innerdataset="familyon" codecolumn="code" datacolumn="value"/>
+        <Button id="Button01" taborder="10" text="초기화" left="323" top="440" width="83" height="42" onclick="Button01_onclick"/>
+        <CheckBox id="CheckBox00" taborder="11" text="childeatra" left="340" top="91" width="110" height="24" onclick="CheckBox00_onclick"/>
+        <CheckBox id="CheckBox01" taborder="12" text="oldeatra" left="440" top="91" width="80" height="27" onclick="CheckBox01_onclick"/>
+        <Button id="Button02" taborder="13" text="저장" left="418" top="440" width="92" height="43" onclick="Button02_onclick"/>
+        <Button id="Button03" taborder="14" text="추가" left="345" top="195" width="85" height="42" onclick="Button03_onclick"/>
+        <Button id="Button04" taborder="15" text="삭제" left="524" top="443" width="84" height="42" onclick="Button04_onclick"/>
+      </Layout>
+    </Layouts>
+    <Script type="xscript5.1"><![CDATA[
+this.Button00_onclick = function(obj:nexacro.Button,e:nexacro.ClickEventInfo)
+{
+      var family= this.MaskEdit00.value;	  
+	
+	  
+	 var id = "searche";  
+     var url = "http://localhost:8090/familysearch?family=" + family;
+     var reqDs = "";
+     var respDs = "family=ddEmp";
+     var args =  "";
+     var callback = "callback";
+	 
+	 this.transaction(id,url,reqDs,respDs,args,callback)
+	 
+	
+	
+};
+
+
+this.callback = function(id, code, message)
+{
+
+	if(id=="searche"){
+		 if (code == 0) {
+		 
+				this.alert(this.family.saveXML());
+			  this.alert(message);
+			  trace(message);	
+		 } 
+		 else {
+			  this.alert("Error["+code+"]:"+message);
+			  trace("Error["+code+"]:"+message);
+		 }	
+     }
+	 else if(id=="onload")
+		if (code == 0) {
+			this.family.addRow();
+			  this.alert(message);
+			  trace(message);	
+			
+		 } else {
+			  this.alert("Error["+code+"]:"+message);
+			  trace("Error["+code+"]:"+message);
+		 }	
+		 
+			
+ }
+
+this.familyon_onload = function(obj:nexacro.NormalDataset,e:nexacro.DSLoadEventInfo)
+{		
+ 
+	
+	  
+	 var id = "onload";  
+     var url = "http://localhost:8090/familyonload";
+     var reqDs = "";
+     var respDs = "familyon=ddEmp";
+     var args =  "";
+     var callback = "callback";
+	 
+	 this.transaction(id,url,reqDs,respDs,args,callback)
+	
+};
+
+this.Button01_onclick = function(obj:nexacro.Button,e:nexacro.ClickEventInfo)
+{
+		this.family.clearData();
+		 this.family.addRow();
+
+};
+
+
+
+this.Button02_onclick = function(obj:nexacro.Button,e:nexacro.ClickEventInfo)
+{
+	
+	  
+	  
+	 var id = "save";  
+     var url = "http://localhost:8090/familysave";
+     var reqDs = "dsemp=family:U";
+     var respDs = "";
+     var args =  "";
+     var callback = "callback";
+	 
+	 this.transaction(id,url,reqDs,respDs,args,callback)
+	
+	
+};
+
+
+
+this.CheckBox00_onclick = function(obj:nexacro.CheckBox,e:nexacro.ClickEventInfo)
+{
+	
+	if(this.CheckBox00.value == true){
+		this.CheckBox01.set_enable(false);
+		this.family.setColumn(this.family.rowposition,5,"Y");
+		
+	}
+	else if(this.CheckBox00.value == false){
+		this.CheckBox01.set_enable(true); 
+		this.family.setColumn(this.family.rowposition,5," ");
+	}
+	
+	
+	
+};
+
+this.CheckBox01_onclick = function(obj:nexacro.CheckBox,e:nexacro.ClickEventInfo)
+{
+	
+	if(this.CheckBox01.value == true){
+		this.CheckBox00.set_enable(false);
+		this.family.setColumn(this.family.rowposition,6,"Y");
+	}
+	else if(this.CheckBox01.value == false){
+		this.CheckBox00.set_enable(true); 
+		this.family.setColumn(this.family.rowposition,6," ");
+	}
+};
+
+this.Grid00_oncellclick = function(obj:nexacro.Grid,e:nexacro.GridClickEventInfo)
+{
+	  if(this.CheckBox00.value == false && this.CheckBox01.value == false){
+	     	this.CheckBox00.set_enable(true);
+			this.CheckBox01.set_enable(true);
+	  }
+	  else if(this.CheckBox00.value == true && this.CheckBox01.value == false){
+					 this.CheckBox00.set_enable(true);
+					this.CheckBox01.set_enable(false);
+	  }
+	   else if(this.CheckBox00.value == false && this.CheckBox01.value == true){
+	                  this.CheckBox00.set_enable(false);
+						this.CheckBox01.set_enable(true);
+						
+	}					
+	  
+};
+
+this.Button03_onclick = function(obj:nexacro.Button,e:nexacro.ClickEventInfo)
+{
+			
+			this.family.addRow();
+			
+			this.family.setColumn(this.family.rowposition,0,this.MaskEdit00.value);
+			
+			this.MaskEdit00.set_value(this.family.getColumn(0,0));
+			this.Edit00.set_value(this.family.getColumn(0,1));
+		
+
+};
+
+this.family_oncolumnchanged = function(obj:nexacro.NormalDataset,e:nexacro.DSColChangeEventInfo)
+{
+	var code = this.family.getColumn(this.family.rowposition,2)
+	
+	this.family.setColumn(this.family.rowposition,5,' ')
+	this.family.setColumn(this.family.rowposition,6,' ')
+	
+	if(code == 3 || code == 4){
+        this.family.setColumn(this.family.rowposition,5,'Y')
+	
+	}
+	else if(code == 9){
+		this.family.setColumn(this.family.rowposition,6,'Y')
+	}
+};
+
+this.Button04_onclick = function(obj:nexacro.Button,e:nexacro.ClickEventInfo)
+{
+	
+	
+      this.family.deleteRow(this.family.rowposition);    
+	
+
+ var id = "delete";  
+     var url = "http://localhost:8090/familysave";
+     var reqDs = "dsemp=family:U";
+     var respDs = "";
+     var args =  "";
+     var callback = "callback";
+	 
+	 this.transaction(id,url,reqDs,respDs,args,callback)
+};
+]]></Script>
+    <Objects>
+      <Dataset id="family" oncolumnchanged="family_oncolumnchanged">
+        <ColumnInfo>
+          <Column id="empCd" type="STRING" size="4"/>
+          <Column id="empNm" type="STRING" size="20"/>
+          <Column id="code" type="STRING" size="2"/>
+          <Column id="value" type="STRING" size="20"/>
+          <Column id="familyName" type="STRING" size="20"/>
+          <Column id="childeatra" type="STRING" size="2"/>
+          <Column id="oldeatra" type="STRING" size="4"/>
+        </ColumnInfo>
+      </Dataset>
+      <Dataset id="familyon" onload="familyon_onload">
+        <ColumnInfo>
+          <Column id="code" type="STRING" size="2"/>
+          <Column id="value" type="STRING" size="20"/>
+        </ColumnInfo>
+      </Dataset>
+    </Objects>
+    <Bind>
+      <BindItem id="item1" compid="Edit00" propid="value" datasetid="family" columnid="empNm"/>
+      <BindItem id="item3" compid="Edit01" propid="value" datasetid="family" columnid="familyName"/>
+      <BindItem id="item5" compid="Combo00" propid="text" datasetid="family" columnid="value"/>
+      <BindItem id="item2" compid="Combo00" propid="value" datasetid="family" columnid="code"/>
+    </Bind>
+  </Form>
+</FDL>
